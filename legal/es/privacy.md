@@ -44,7 +44,7 @@ Podemos actualizar nuestra Política de Privacidad periódicamente. Se recomiend
 La Aplicación incluye un asistente opcional que responde preguntas sobre sus saldos y prepara registros. Para funcionar:
 
 *   Cuando usted envía una pregunta, un comando de texto (por ejemplo, "José me abonó 20.000") o una imagen de comprobante, ese contenido, junto con un resumen de sus clientes y saldos, se envía a **Google (Gemini API)** para su procesamiento. Solo se envía la información necesaria para responder su solicitud.
-*   Las respuestas se devuelven a su dispositivo. **Las consultas y el historial del chat no se almacenan en nuestros servidores**; el historial del asistente se guarda únicamente en su teléfono y usted puede borrarlo desde la Aplicación.
+*   Las respuestas se devuelven a su dispositivo. **Las consultas y el historial del chat no se almacenan en nuestros servidores**; el historial del asistente se guarda únicamente en su teléfono y usted puede borrarlo desde la Aplicación. Para evitar respuestas duplicadas por reintentos de red, la última respuesta puede conservarse temporalmente en nuestros servidores como caché técnica.
 *   El dictado por voz utiliza el servicio de reconocimiento de voz del sistema operativo. La Aplicación solo recibe el texto reconocido y no accede al audio.
 *   Ninguna acción del asistente modifica sus datos sin su confirmación explícita.
 *   El contenido enviado se procesa bajo las condiciones de servicio de pago del proveedor y no se utiliza para entrenar sus modelos.

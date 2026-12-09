@@ -44,7 +44,7 @@ We may update our Privacy Policy periodically. It is recommended to review this 
 The App includes an optional assistant that answers questions about your balances and prepares entries. In order to work:
 
 *   When you send a question, a text command (for example, "José paid me 20,000") or a receipt image, that content, together with a summary of your clients and balances, is sent to **Google (Gemini API)** for processing. Only the information needed to answer your request is sent.
-*   Responses are returned to your device. **Your requests and chat history are not stored on our servers**; the assistant history is stored only on your phone and you can delete it from the App.
+*   Responses are returned to your device. **Your requests and chat history are not stored on our servers**; the assistant history is stored only on your phone and you can delete it from the App. To prevent duplicate responses caused by network retries, the latest response may be temporarily kept on our servers as a technical cache.
 *   Voice dictation uses the operating system's speech recognition service. The App only receives the recognized text and does not access the audio.
 *   No assistant action modifies your data without your explicit confirmation.
 *   Content sent is processed under the provider's paid service terms and is not used to train its models.

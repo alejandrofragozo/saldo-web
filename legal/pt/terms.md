@@ -1,6 +1,6 @@
 # Termos e Condições de Uso - Saldo
 
-Última atualização: 13 de junho de 2026.
+Última atualização: 9 de dezembro de 2026.
 
 ## 1. Introdução
 Ao usar o Saldo, você aceita estes termos. Se não concordar, por favor, não utilize o aplicativo.
@@ -8,6 +8,7 @@ Ao usar o Saldo, você aceita estes termos. Se não concordar, por favor, não u
 ## 2. Diferenciação de Planos
 - **Plano Gratuito (Free)**: A sincronização de dados é manual. É responsabilidade do usuário realizar a sincronização (Uplink) para fazer backup de suas alterações na nuvem.
 - **Plano Premium**: Inclui sincronização automática em tempo real.
+- **Assistente de IA**: Disponível em ambos os planos com cotas diferentes (ver seção 9).
 
 ## 3. Responsabilidade do Usuário
 É de responsabilidade exclusiva do usuário:
@@ -34,3 +35,10 @@ Ao usar o Saldo, você aceita estes termos. Se não concordar, por favor, não u
 
 ## 8. Modificações
 Reservamo-nos o direito de modificar estes termos. O usuário será notificado sobre mudanças relevantes e será solicitada uma nova aceitação.
+
+## 9. Assistente com inteligência artificial
+*   **Natureza do assistente**: É um recurso opcional de apoio. Suas respostas e os dados que extrai (valores, datas, nomes) podem conter erros; você deve revisá-los antes de confirmar. O assistente não executa alterações sem a sua confirmação.
+*   **Cotas**: O Plano Gratuito inclui 5 consultas de texto e 2 leituras de imagens durante a vida da conta. O Plano Premium inclui até 150 consultas de texto por mês (máximo 8 por dia), 60 leituras de imagens por mês (máximo 2 por dia) e 4 análises por mês. As consultas de texto e os comandos de registro por texto compartilham a mesma cota. O Aplicativo sempre mostra os limites vigentes; as cotas podem ser ajustadas por motivos técnicos ou de custo e as alterações serão informadas no Aplicativo.
+*   **Não é aconselhamento financeiro**: O assistente não oferece aconselhamento financeiro, jurídico ou contábil.
+*   **Disponibilidade**: O assistente depende de provedores externos de inteligência artificial e pode ficar indisponível temporária ou permanentemente. Se for desativado, o restante do Aplicativo continua funcionando normalmente.
+*   **Conteúdo que você envia**: Não inclua dados de terceiros sem autorização nem informações sensíveis desnecessárias nas suas consultas ou comprovantes.

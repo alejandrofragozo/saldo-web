@@ -1,6 +1,6 @@
 # Política de Privacidade - Saldo
 
-Última atualização: 13 de junho de 2026.
+Última atualização: 9 de dezembro de 2026.
 
 ## 1. Introdução
 O aplicativo Saldo (doravante, "o Aplicativo") é de propriedade de Alejandro Eduardo Fragozo Restrepo.
@@ -24,6 +24,7 @@ Utilizamos serviços de terceiros de confiança que podem coletar informações 
 *   **Google Play Services**: Para a gestão do aplicativo e compras integradas.
 *   **Firebase (Google)**: Para autenticação, banco de dados em tempo real e notificações push.
 *   **Google AdMob**: Para exibir publicidade no plano gratuito. O AdMob pode usar identificadores de publicidade para personalizar anúncios.
+*   **Google Gemini (API de IA do Google)**: Processa as solicitações do assistente de IA (texto, comandos e comprovantes) conforme descrito na seção 9.
 
 ## 5. Segurança dos dados
 Valorizamos sua confiança ao nos fornecer suas informações. Portanto, usamos criptografia de dados em trânsito e protocolos de segurança do Firebase para proteger suas informações. No entanto, lembre-se de que nenhum método de transmissão pela Internet ou armazenamento eletrônico é 100% seguro.
@@ -39,6 +40,14 @@ Nossos serviços não são direcionados a menores de 18 anos. Não permitimos o 
 ## 8. Alterações a esta política
 Podemos atualizar nossa Política de Privacidade periodicamente. Recomenda-se revisar esta página de tempos em tempos para verificar se há alterações.
 
-## 9. Contato
+## 9. Assistente com inteligência artificial
+O Aplicativo inclui um assistente opcional que responde perguntas sobre seus saldos e prepara registros. Para funcionar:
+
+*   Quando você envia uma pergunta, um comando de texto (por exemplo, "José me pagou 20.000") ou uma imagem de comprovante, esse conteúdo, junto com um resumo dos seus clientes e saldos, é enviado ao **Google (Gemini API)** para processamento. Apenas as informações necessárias para responder à sua solicitação são enviadas.
+*   As respostas são devolvidas ao seu dispositivo. **As consultas e o histórico do chat não são armazenados em nossos servidores**; o histórico do assistente é armazenado apenas no seu celular e você pode apagá-lo no Aplicativo.
+*   O ditado por voz usa o serviço de reconhecimento de voz do sistema operacional. O Aplicativo recebe apenas o texto reconhecido e não acessa o áudio.
+*   Nenhuma ação do assistente modifica seus dados sem sua confirmação explícita.
+*   O conteúdo enviado é processado sob os termos de serviço pagos do provedor e não é utilizado para treinar seus modelos.
+## 10. Contato
 Se você tiver alguma dúvida ou sugestão sobre nossa Política de Privacidade, não hesite em nos contatar em:
 **E-mail**: alejo.fragozo@gmail.com

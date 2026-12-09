@@ -1,6 +1,6 @@
 # Terms and Conditions of Use - Saldo
 
-Last updated: June 13, 2026.
+Last updated: December 9, 2026.
 
 ## 1. Introduction
 By using Saldo, you accept these terms. If you do not agree, please do not use the application.
@@ -8,6 +8,7 @@ By using Saldo, you accept these terms. If you do not agree, please do not use t
 ## 2. Plan Differentiation
 - **Free Plan**: Data synchronization is manual. It is the user's responsibility to perform synchronization (Uplink) to back up their changes to the cloud.
 - **Premium Plan**: Includes real-time automatic synchronization.
+- **AI assistant**: Available in both plans with different quotas (see section 9).
 
 ## 3. User Responsibility
 It is the sole responsibility of the user to:
@@ -34,3 +35,10 @@ It is the sole responsibility of the user to:
 
 ## 8. Modifications
 We reserve the right to modify these terms. The user will be notified of relevant changes and will be asked to accept them again.
+
+## 9. Artificial intelligence assistant
+*   **Nature of the assistant**: It is an optional support feature. Its answers and the data it extracts (amounts, dates, names) may contain errors; you must review them before confirming. The assistant does not make changes without your confirmation.
+*   **Quotas**: The Free Plan includes 5 text requests and 2 image reads over the life of the account. The Premium Plan includes up to 150 text requests per month (maximum 8 per day), 60 image reads per month (maximum 2 per day) and 4 analyses per month. Text questions and text-based entry commands share the same quota. The App always shows the current limits; quotas may be adjusted for technical or cost reasons and changes will be disclosed in the App.
+*   **Not financial advice**: The assistant does not provide financial, legal or accounting advice.
+*   **Availability**: The assistant depends on third-party artificial intelligence providers and may be unavailable temporarily or permanently. If it is disabled, the rest of the App continues to work normally.
+*   **Content you send**: Do not include third-party data without authorization or unnecessary sensitive information in your questions or receipts.

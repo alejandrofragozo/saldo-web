@@ -1,6 +1,6 @@
 # Privacy Policy - Saldo
 
-Last updated: June 13, 2026.
+Last updated: December 9, 2026.
 
 ## 1. Introduction
 The Saldo application (hereinafter, "the Application") is owned by Alejandro Eduardo Fragozo Restrepo.
@@ -24,6 +24,7 @@ We use trusted third-party services that may collect information used to identif
 *   **Google Play Services**: For application management and integrated purchases.
 *   **Firebase (Google)**: For authentication, real-time database, and push notifications.
 *   **Google AdMob**: To show advertising in the free plan. AdMob may use advertising identifiers to personalize ads.
+*   **Google Gemini (Google AI API)**: Processes the AI assistant requests (text, commands and receipts) as described in section 9.
 
 ## 5. Data security
 We value your trust in providing us with your information. Therefore, we use encryption of data in transit and Firebase security protocols to protect your information. However, remember that no method of transmission over the Internet or electronic storage is 100% secure.
@@ -39,6 +40,14 @@ Our services are not directed to persons under 18. We do not allow the use of th
 ## 8. Changes to this policy
 We may update our Privacy Policy periodically. It is recommended to review this page from time to time for changes.
 
-## 9. Contact
+## 9. Artificial intelligence assistant
+The App includes an optional assistant that answers questions about your balances and prepares entries. In order to work:
+
+*   When you send a question, a text command (for example, "José paid me 20,000") or a receipt image, that content, together with a summary of your clients and balances, is sent to **Google (Gemini API)** for processing. Only the information needed to answer your request is sent.
+*   Responses are returned to your device. **Your requests and chat history are not stored on our servers**; the assistant history is stored only on your phone and you can delete it from the App.
+*   Voice dictation uses the operating system's speech recognition service. The App only receives the recognized text and does not access the audio.
+*   No assistant action modifies your data without your explicit confirmation.
+*   Content sent is processed under the provider's paid service terms and is not used to train its models.
+## 10. Contact
 If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at:
 **Email**: alejo.fragozo@gmail.com

@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App para controlar las deudas de tus clientes | Saldo</title>
+    <meta name="description"
+        content="Registra ventas a crédito y abonos, consulta cuánto te debe cada cliente y no pierdas el historial. Funciona sin internet. Gratis en Android.">
+    <link rel="canonical" href="https://alejandrofragozo.github.io/saldo-web/control-de-deudas-clientes/">
+    <link rel="alternate" hreflang="es" href="https://alejandrofragozo.github.io/saldo-web/control-de-deudas-clientes/">
+    <link rel="alternate" hreflang="x-default" href="https://alejandrofragozo.github.io/saldo-web/control-de-deudas-clientes/">
+    <meta name="theme-color" content="#09184D">
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Saldo" />
+    <meta property="og:locale" content="es_CO" />
+    <meta property="og:title" content="App para controlar las deudas de tus clientes | Saldo" />
+    <meta property="og:description"
+        content="Registra ventas a crédito y abonos, consulta cuánto te debe cada cliente y no pierdas el historial. Funciona sin internet. Gratis en Android." />
+    <meta property="og:image" content="https://alejandrofragozo.github.io/saldo-web/assets/img/og-image.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Saldo: control de deudas de clientes" />
+    <meta property="og:url" content="https://alejandrofragozo.github.io/saldo-web/control-de-deudas-clientes/" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="App para controlar las deudas de tus clientes | Saldo" />
+    <meta name="twitter:description"
+        content="Registra ventas a crédito y abonos, consulta cuánto te debe cada cliente y no pierdas el historial. Funciona sin internet. Gratis en Android." />
+    <meta name="twitter:image" content="https://alejandrofragozo.github.io/saldo-web/assets/img/og-image.jpg" />
+
+    <link rel="stylesheet" href="/saldo-web/assets/css/site.css">
+    <link rel="icon" type="image/png" href="/saldo-web/assets/img/favicon.png">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebPage",
+                "@id": "https://alejandrofragozo.github.io/saldo-web/control-de-deudas-clientes/#webpage",
+                "url": "https://alejandrofragozo.github.io/saldo-web/control-de-deudas-clientes/",
+                "name": "App para controlar las deudas de tus clientes | Saldo",
+                "description": "Registra ventas a crédito y abonos, consulta cuánto te debe cada cliente y no pierdas el historial. Funciona sin internet. Gratis en Android.",
+                "inLanguage": "es",
+                "isPartOf": { "@id": "https://alejandrofragozo.github.io/saldo-web/#website" },
+                "about": { "@id": "https://alejandrofragozo.github.io/saldo-web/#app" }
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Saldo",
+                        "item": "https://alejandrofragozo.github.io/saldo-web/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Control de deudas de clientes",
+                        "item": "https://alejandrofragozo.github.io/saldo-web/control-de-deudas-clientes/"
+                    }
+                ]
+            },
+            {
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "¿Cómo sé cuánto me debe cada cliente?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "En la pantalla principal de Saldo ves la deuda total y la lista de clientes con su saldo. Al entrar a la ficha de un cliente encuentras el detalle de sus ventas a crédito, sus abonos y el saldo pendiente actualizado."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Puedo registrar pagos parciales o abonos?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sí. Cada abono se registra con su monto y queda en el historial del cliente. El saldo pendiente se recalcula automáticamente y, si el cliente paga de más, la app muestra el saldo a favor."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Se pierden los datos si cambio de teléfono?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Saldo guarda tus datos con respaldo en Firebase. En el plan Premium la sincronización es automática en tiempo real entre dispositivos; en el plan Gratuito puedes hacer respaldos manuales."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Puedo consultar las deudas sin internet?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sí. Saldo funciona sin conexión: puedes registrar clientes, ventas a crédito y abonos aunque no tengas internet. Cuando vuelves a conectarte, los datos se sincronizan según tu plan."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Saldo reemplaza a mi cuaderno o a la hoja de cálculo?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sí. Saldo está pensada para llevar el control de deudas de clientes sin cuadernos ni hojas de cálculo: cada movimiento queda registrado con fecha y monto, y los totales se calculan solos."
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+    </script>
+</head>
+
+<body class="bg-gray-50 text-gray-900 font-sans">
+
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center gap-4">
+                <a href="/saldo-web/" class="flex items-center" aria-label="Saldo - inicio">
+                    <span class="text-2xl font-bold" style="color: #09184D;"><i class="fas fa-wallet mr-2"></i>Saldo</span>
+                </a>
+                <div class="hidden md:flex items-center space-x-6 text-sm font-medium text-gray-600">
+                    <a href="/saldo-web/#features" class="hover:text-blue-600">Funciones</a>
+                    <a href="/saldo-web/#plans" class="hover:text-blue-600">Planes</a>
+                    <a href="/saldo-web/#faq" class="hover:text-blue-600">Preguntas frecuentes</a>
+                </div>
+                <a href="https://play.google.com/store/apps/details?id=com.fragozo.saldo" target="_blank"
+                    rel="noopener noreferrer"
+                    class="gradient-bg text-white px-5 py-2 rounded-full font-semibold hover:opacity-90 transition text-sm whitespace-nowrap">
+                    Descargar
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="gradient-bg text-white py-16 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <p class="text-blue-200 text-sm mb-4">
+                <a href="/saldo-web/" class="underline hover:text-white">Inicio</a> <span class="mx-1">›</span> Control de deudas de clientes
+            </p>
+            <h1 class="text-3xl md:text-5xl font-extrabold mb-6">Controla las deudas de tus clientes desde el celular</h1>
+            <p class="text-lg md:text-xl opacity-90 max-w-2xl mx-auto mb-8">
+                Saldo te ayuda a llevar el control de las deudas de tus clientes: cada venta a crédito, cada abono y el saldo
+                de cada persona, ordenados y siempre a mano.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="https://play.google.com/store/apps/details?id=com.fragozo.saldo" target="_blank"
+                    rel="noopener noreferrer"
+                    class="bg-white text-blue-900 px-8 py-4 rounded-xl text-lg font-bold hover:bg-gray-100 transition shadow-lg inline-flex items-center justify-center">
+                    <i class="fab fa-google-play mr-2"></i> Descargar gratis
+                </a>
+                <a href="#control"
+                    class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-xl text-lg font-bold hover:bg-white hover:text-blue-900 transition">
+                    Ver cómo funciona
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="py-16 px-4 bg-white">
+            <div class="max-w-3xl mx-auto">
+                <h2 class="text-2xl md:text-3xl font-bold mb-6" style="color: #09184D;">Cuando el cuaderno y la hoja de cálculo se quedan cortos</h2>
+                <p class="text-gray-600 text-lg mb-4">
+                    Llevar las deudas de los clientes en un cuaderno o en una hoja de cálculo funciona hasta que las ventas a
+                    crédito crecen: las hojas se desordenan, las sumas no cuadran, un abono se queda sin anotar y al final
+                    del mes no sabes con certeza cuánto te deben ni quién lleva más tiempo sin pagar.
+                </p>
+                <p class="text-gray-600 text-lg mb-6">
+                    Saldo ordena esa información por ti: registras los movimientos en segundos y la app calcula los saldos,
+                    guarda el historial y te muestra el panorama completo de tu cartera de clientes.
+                </p>
+                <ul class="space-y-3 text-gray-700">
+                    <li class="flex items-start"><i class="fas fa-check-circle mr-3 mt-1" style="color: #09184D;"></i>Un registro por cada venta a crédito, con fecha y monto.</li>
+                    <li class="flex items-start"><i class="fas fa-check-circle mr-3 mt-1" style="color: #09184D;"></i>Un registro por cada abono, sin tachones ni enmiendas.</li>
+                    <li class="flex items-start"><i class="fas fa-check-circle mr-3 mt-1" style="color: #09184D;"></i>Totales que se calculan solos: deuda total y saldo a favor.</li>
+                    <li class="flex items-start"><i class="fas fa-check-circle mr-3 mt-1" style="color: #09184D;"></i>Historial completo por cliente para resolver cualquier duda.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="control" class="py-16 px-4 bg-gray-50 scroll-mt-16">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="text-2xl md:text-3xl font-bold text-center mb-10" style="color: #09184D;">Todo el control de tus deudas en una app</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-white p-8 rounded-2xl border hover:shadow-xl transition">
+                        <div class="w-14 h-14 bg-blue-100 rounded-lg flex items-center justify-center text-blue-600 mb-5">
+                            <i class="fas fa-users text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Gestión de clientes</h3>
+                        <p class="text-gray-600">Registra a tus clientes con su información de contacto y establece límites de
+                            crédito personalizados para cada uno.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-2xl border hover:shadow-xl transition">
+                        <div class="w-14 h-14 bg-green-100 rounded-lg flex items-center justify-center text-green-600 mb-5">
+                            <i class="fas fa-file-invoice-dollar text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Control de deudas y abonos</h3>
+                        <p class="text-gray-600">Añade ventas a crédito en segundos y mantén un historial detallado de cada
+                            movimiento y abono. El saldo pendiente se actualiza solo.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-2xl border hover:shadow-xl transition">
+                        <div class="w-14 h-14 bg-purple-100 rounded-lg flex items-center justify-center text-purple-600 mb-5">
+                            <i class="fas fa-bell text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Recordatorios</h3>
+                        <p class="text-gray-600">Configura notificaciones locales para que nunca olvides realizar un cobro
+                            importante y mantén tus cuentas al día.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-2xl border hover:shadow-xl transition">
+                        <div class="w-14 h-14 bg-indigo-100 rounded-lg flex items-center justify-center text-indigo-600 mb-5">
+                            <i class="fas fa-cloud-upload-alt text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Seguridad y respaldo</h3>
+                        <p class="text-gray-600">Saldo funciona sin internet y usa infraestructura de Firebase para respaldar
+                            tu información. Con Premium, la sincronización es automática en tiempo real.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 px-4 bg-white">
+            <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2 flex justify-center gap-6">
+                    <figure class="flex flex-col items-center">
+                        <div class="bg-black rounded-[2.2rem] p-3 shadow-2xl" style="max-width: 260px;">
+                            <img src="/saldo-web/assets/img/app-screenshot_es.webp" width="720" height="1560"
+                                loading="lazy" decoding="async" class="w-full h-auto rounded-[1.7rem]"
+                                alt="Captura de Saldo: resumen de deuda total, saldo a favor y saldo por cliente">
+                        </div>
+                    </figure>
+                    <figure class="hidden sm:flex flex-col items-center">
+                        <div class="bg-black rounded-[2.2rem] p-3 shadow-2xl" style="max-width: 260px;">
+                            <img src="/saldo-web/assets/img/ai-chat_es.webp" width="540" height="1170"
+                                loading="lazy" decoding="async" class="w-full h-auto rounded-[1.7rem]"
+                                alt="Captura del asistente con IA de Saldo respondiendo una pregunta sobre los saldos">
+                        </div>
+                    </figure>
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-2xl md:text-3xl font-bold mb-4" style="color: #09184D;">Cuentas claras con cada cliente</h2>
+                    <p class="text-gray-600 text-lg mb-6">
+                        Consulta la deuda total de tu negocio y el saldo de cada cliente en la pantalla principal. Si quieres
+                        saber más sobre alguien en concreto, abre su ficha para revisar sus créditos y abonos, o pregúntale al
+                        asistente con IA: «¿Quién me debe más?».
+                    </p>
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="flex items-center"><i class="fas fa-check mr-3" style="color: #09184D;"></i>Resumen de deuda total y saldo a favor.</li>
+                        <li class="flex items-center"><i class="fas fa-check mr-3" style="color: #09184D;"></i>Estado de cada cliente: cuánto debe o cuánto tiene a favor.</li>
+                        <li class="flex items-center"><i class="fas fa-check mr-3" style="color: #09184D;"></i>Historial de cada movimiento y abono con fechas.</li>
+                        <li class="flex items-center"><i class="fas fa-check mr-3" style="color: #09184D;"></i>Datos guardados en el teléfono y con respaldo en Firebase.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 px-4 bg-gray-50">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-2xl md:text-3xl font-bold mb-10" style="color: #09184D;">Empieza en 3 pasos</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
+                    <div class="bg-white p-6 rounded-2xl border">
+                        <div class="text-3xl font-extrabold mb-3" style="color: #09184D;">1</div>
+                        <h3 class="font-bold mb-2">Descarga Saldo</h3>
+                        <p class="text-gray-600">Instálala gratis desde Google Play en tu teléfono Android.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border">
+                        <div class="text-3xl font-extrabold mb-3" style="color: #09184D;">2</div>
+                        <h3 class="font-bold mb-2">Registra clientes y deudas</h3>
+                        <p class="text-gray-600">Crea la ficha de cada cliente y añade sus ventas a crédito.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border">
+                        <div class="text-3xl font-extrabold mb-3" style="color: #09184D;">3</div>
+                        <h3 class="font-bold mb-2">Anota los abonos</h3>
+                        <p class="text-gray-600">Registra cada pago para mantener los saldos al día y cobrar a tiempo.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 px-4 bg-white">
+            <div class="max-w-3xl mx-auto">
+                <h2 class="text-2xl md:text-3xl font-bold mb-8 text-center" style="color: #09184D;">Preguntas frecuentes</h2>
+                <div class="space-y-4">
+                    <details class="group border rounded-2xl p-6 transition open:shadow-md">
+                        <summary class="flex justify-between items-center gap-4 cursor-pointer font-semibold text-gray-900 select-none list-none [&::-webkit-details-marker]:hidden">
+                            <span>¿Cómo sé cuánto me debe cada cliente?</span>
+                            <i class="fas fa-chevron-down text-gray-400 transition-transform duration-200 group-open:rotate-180"></i>
+                        </summary>
+                        <p class="mt-4 text-gray-600">En la pantalla principal de Saldo ves la deuda total y la lista de clientes con su saldo. Al entrar a la ficha de un cliente encuentras el detalle de sus ventas a crédito, sus abonos y el saldo pendiente actualizado.</p>
+                    </details>
+                    <details class="group border rounded-2xl p-6 transition open:shadow-md">
+                        <summary class="flex justify-between items-center gap-4 cursor-pointer font-semibold text-gray-900 select-none list-none [&::-webkit-details-marker]:hidden">
+                            <span>¿Puedo registrar pagos parciales o abonos?</span>
+                            <i class="fas fa-chevron-down text-gray-400 transition-transform duration-200 group-open:rotate-180"></i>
+                        </summary>
+                        <p class="mt-4 text-gray-600">Sí. Cada abono se registra con su monto y queda en el historial del cliente. El saldo pendiente se recalcula automáticamente y, si el cliente paga de más, la app muestra el saldo a favor.</p>
+                    </details>
+                    <details class="group border rounded-2xl p-6 transition open:shadow-md">
+                        <summary class="flex justify-between items-center gap-4 cursor-pointer font-semibold text-gray-900 select-none list-none [&::-webkit-details-marker]:hidden">
+                            <span>¿Se pierden los datos si cambio de teléfono?</span>
+                            <i class="fas fa-chevron-down text-gray-400 transition-transform duration-200 group-open:rotate-180"></i>
+                        </summary>
+                        <p class="mt-4 text-gray-600">Saldo guarda tus datos con respaldo en Firebase. En el plan Premium la sincronización es automática en tiempo real entre dispositivos; en el plan Gratuito puedes hacer respaldos manuales.</p>
+                    </details>
+                    <details class="group border rounded-2xl p-6 transition open:shadow-md">
+                        <summary class="flex justify-between items-center gap-4 cursor-pointer font-semibold text-gray-900 select-none list-none [&::-webkit-details-marker]:hidden">
+                            <span>¿Puedo consultar las deudas sin internet?</span>
+                            <i class="fas fa-chevron-down text-gray-400 transition-transform duration-200 group-open:rotate-180"></i>
+                        </summary>
+                        <p class="mt-4 text-gray-600">Sí. Saldo funciona sin conexión: puedes registrar clientes, ventas a crédito y abonos aunque no tengas internet. Cuando vuelves a conectarte, los datos se sincronizan según tu plan.</p>
+                    </details>
+                    <details class="group border rounded-2xl p-6 transition open:shadow-md">
+                        <summary class="flex justify-between items-center gap-4 cursor-pointer font-semibold text-gray-900 select-none list-none [&::-webkit-details-marker]:hidden">
+                            <span>¿Saldo reemplaza a mi cuaderno o a la hoja de cálculo?</span>
+                            <i class="fas fa-chevron-down text-gray-400 transition-transform duration-200 group-open:rotate-180"></i>
+                        </summary>
+                        <p class="mt-4 text-gray-600">Sí. Saldo está pensada para llevar el control de deudas de clientes sin cuadernos ni hojas de cálculo: cada movimiento queda registrado con fecha y monto, y los totales se calculan solos.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 px-4 bg-gray-50">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="text-2xl md:text-3xl font-bold text-center mb-8" style="color: #09184D;">También te puede interesar</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <a href="/saldo-web/quien-me-debe/" class="block bg-white border rounded-2xl p-6 hover:shadow-lg transition">
+                        <h3 class="text-lg font-bold mb-2" style="color: #09184D;">¿Quién me debe?</h3>
+                        <p class="text-gray-600 text-sm">Responde en segundos quién te debe, cuánto y desde cuándo.</p>
+                    </a>
+                    <a href="/saldo-web/app-para-fiados/" class="block bg-white border rounded-2xl p-6 hover:shadow-lg transition">
+                        <h3 class="text-lg font-bold mb-2" style="color: #09184D;">App para fiados</h3>
+                        <p class="text-gray-600 text-sm">Reemplaza el cuaderno de fiados de tu tienda por una app ordenada.</p>
+                    </a>
+                    <a href="/saldo-web/recordatorios-de-pago/" class="block bg-white border rounded-2xl p-6 hover:shadow-lg transition">
+                        <h3 class="text-lg font-bold mb-2" style="color: #09184D;">Recordatorios de pago</h3>
+                        <p class="text-gray-600 text-sm">Programa avisos de cobro y no dejes que se te pase ningún pago.</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 px-4 gradient-bg text-white">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-2xl md:text-3xl font-bold mb-4">Ten el control de tus deudas en la palma de tu mano</h2>
+                <p class="text-blue-100/90 text-lg mb-8">Descarga Saldo gratis en tu Android y lleva las cuentas de tus clientes al día.</p>
+                <a href="https://play.google.com/store/apps/details?id=com.fragozo.saldo" target="_blank"
+                    rel="noopener noreferrer"
+                    class="bg-white text-blue-900 px-8 py-4 rounded-xl font-bold hover:bg-gray-100 transition inline-flex items-center">
+                    <i class="fab fa-google-play mr-2"></i> Descargar Saldo gratis
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 text-gray-400 py-10 px-4 text-sm">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+            <span class="text-white text-xl font-bold italic"><i class="fas fa-wallet mr-2"></i>Saldo</span>
+            <div class="flex flex-wrap justify-center items-center gap-x-6 gap-y-2">
+                <a href="/saldo-web/" class="hover:text-white transition">Inicio</a>
+                <a href="/saldo-web/#faq" class="hover:text-white transition">FAQ</a>
+                <a href="/saldo-web/legal/index.html?lang=es&doc=privacy" class="hover:text-white transition">Privacidad</a>
+                <a href="/saldo-web/legal/index.html?lang=es&doc=terms" class="hover:text-white transition">Términos</a>
+                <a href="mailto:alejo.fragozo@gmail.com" class="hover:text-white transition">Soporte</a>
+                <a href="https://www.youtube.com/@saldoappoficial" target="_blank" rel="noopener noreferrer"
+                    class="hover:text-white transition" aria-label="YouTube de Saldo"><i class="fab fa-youtube text-lg"></i></a>
+            </div>
+        </div>
+        <div class="max-w-6xl mx-auto border-t border-gray-800 mt-8 pt-6 text-center">
+            &copy; 2026 Saldo. Todos los derechos reservados.
+        </div>
+    </footer>
+
+</body>
+
+</html>

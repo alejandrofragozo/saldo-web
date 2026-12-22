@@ -1,5 +1,9 @@
-/* Build (Tailwind 3.4): npx tailwindcss@3.4.17 -i assets/css/site.src.css -o assets/css/site.css --content "./index.html,./legal/index.html,./404.html" --minify
-   Al añadir páginas nuevas (p. ej. /app-para-fiados/index.html), agréguelas a --content y recompile. */
+/* Build (Tailwind 3.4): npx tailwindcss@3.4.17 -i assets/css/site.src.css -o assets/css/site.css --content "./index.html,./legal/index.html,./404.html,./app-para-fiados/index.html,./control-de-deudas-clientes/index.html,./recordatorios-de-pago/index.html,./creditos-pequenos-negocios/index.html,./quien-me-debe/index.html,./asistente-ia-cobros/index.html" --minify
+   Al añadir páginas nuevas, agréguelas a --content y recompile. */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+.gradient-bg {
+    background: linear-gradient(135deg, #09184D 0%, #1a2d6b 100%);
+}

@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App para fiados: controla los fiados de tu tienda | Saldo</title>
+    <meta name="description"
+        content="Anota los fiados de tus clientes en segundos: quién debe, cuánto y desde cuándo. Abonos al día y recordatorios de cobro. Gratis en Android.">
+    <link rel="canonical" href="https://alejandrofragozo.github.io/saldo-web/app-para-fiados/">
+    <link rel="alternate" hreflang="es" href="https://alejandrofragozo.github.io/saldo-web/app-para-fiados/">
+    <link rel="alternate" hreflang="x-default" href="https://alejandrofragozo.github.io/saldo-web/app-para-fiados/">
+    <meta name="theme-color" content="#09184D">
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Saldo" />
+    <meta property="og:locale" content="es_CO" />
+    <meta property="og:title" content="App para fiados: controla los fiados de tu tienda | Saldo" />
+    <meta property="og:description"
+        content="Anota los fiados de tus clientes en segundos: quién debe, cuánto y desde cuándo. Abonos al día y recordatorios de cobro. Gratis en Android." />
+    <meta property="og:image" content="https://alejandrofragozo.github.io/saldo-web/assets/img/og-image.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Saldo: app para fiados en tu tienda" />
+    <meta property="og:url" content="https://alejandrofragozo.github.io/saldo-web/app-para-fiados/" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="App para fiados: controla los fiados de tu tienda | Saldo" />
+    <meta name="twitter:description"
+        content="Anota los fiados de tus clientes en segundos: quién debe, cuánto y desde cuándo. Abonos al día y recordatorios de cobro. Gratis en Android." />
+    <meta name="twitter:image" content="https://alejandrofragozo.github.io/saldo-web/assets/img/og-image.jpg" />
+
+    <link rel="stylesheet" href="/saldo-web/assets/css/site.css">
+    <link rel="icon" type="image/png" href="/saldo-web/assets/img/favicon.png">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebPage",
+                "@id": "https://alejandrofragozo.github.io/saldo-web/app-para-fiados/#webpage",
+                "url": "https://alejandrofragozo.github.io/saldo-web/app-para-fiados/",
+                "name": "App para fiados: controla los fiados de tu tienda | Saldo",
+                "description": "Anota los fiados de tus clientes en segundos: quién debe, cuánto y desde cuándo. Abonos al día y recordatorios de cobro. Gratis en Android.",
+                "inLanguage": "es",
+                "isPartOf": { "@id": "https://alejandrofragozo.github.io/saldo-web/#website" },
+                "about": { "@id": "https://alejandrofragozo.github.io/saldo-web/#app" }
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Saldo",
+                        "item": "https://alejandrofragozo.github.io/saldo-web/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "App para fiados",
+                        "item": "https://alejandrofragozo.github.io/saldo-web/app-para-fiados/"
+                    }
+                ]
+            },
+            {
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "¿Cómo registro un fiado en Saldo?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Registra al cliente (puedes añadir su nombre, teléfono y un límite de crédito) y luego añade la venta a crédito con el monto. Saldo suma el fiado al saldo del cliente y lo muestra en el resumen de deuda total."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Puedo anotar los abonos parciales de un fiado?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sí. Cada abono que registres queda en el historial del cliente con su fecha y monto, y el saldo pendiente se actualiza automáticamente. Si un cliente paga de más, la app refleja el saldo a favor."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Puedo poner un límite de crédito a cada cliente?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sí. Saldo permite configurar límites de crédito personalizados por cliente para que sepas cuánto le fías a cada persona y lleves un control más seguro de tu fiado."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Saldo sirve para una tienda de barrio, miscelánea o panadería?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sí. Saldo está pensada para tiendas, misceláneas, panaderías, ferreterías, papelerías y otros negocios pequeños que venden a crédito o fían a sus clientes de confianza."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿La app funciona sin internet?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sí. Saldo funciona sin conexión: los clientes, fiados y abonos se guardan en tu teléfono. En el plan Premium los datos se sincronizan automáticamente con la nube (Firebase) cuando vuelves a tener internet; en el plan Gratuito puedes hacer respaldos manuales."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Saldo es gratis?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sí. Saldo se descarga gratis en Google Play. El plan Gratuito incluye anuncios y las funciones básicas; el plan Premium añade clientes ilimitados, sincronización automática, sin anuncios y una cuota ampliada del asistente con IA."
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+    </script>
+</head>
+
+<body class="bg-gray-50 text-gray-900 font-sans">
+
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center gap-4">
+                <a href="/saldo-web/" class="flex items-center" aria-label="Saldo - inicio">
+                    <span class="text-2xl font-bold" style="color: #09184D;"><i class="fas fa-wallet mr-2"></i>Saldo</span>
+                </a>
+                <div class="hidden md:flex items-center space-x-6 text-sm font-medium text-gray-600">
+                    <a href="/saldo-web/#features" class="hover:text-blue-600">Funciones</a>
+                    <a href="/saldo-web/#plans" class="hover:text-blue-600">Planes</a>
+                    <a href="/saldo-web/#faq" class="hover:text-blue-600">Preguntas frecuentes</a>
+                </div>
+                <a href="https://play.google.com/store/apps/details?id=com.fragozo.saldo" target="_blank"
+                    rel="noopener noreferrer"
+                    class="gradient-bg text-white px-5 py-2 rounded-full font-semibold hover:opacity-90 transition text-sm whitespace-nowrap">
+                    Descargar
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="gradient-bg text-white py-16 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <p class="text-blue-200 text-sm mb-4">
+                <a href="/saldo-web/" class="underline hover:text-white">Inicio</a> <span class="mx-1">›</span> App para fiados
+            </p>
+            <h1 class="text-3xl md:text-5xl font-extrabold mb-6">App para fiados: lleva el cuaderno de fiados en tu celular</h1>
+            <p class="text-lg md:text-xl opacity-90 max-w-2xl mx-auto mb-8">
+                Si vendes fiado en tu tienda o negocio, Saldo reemplaza el cuaderno: anota cada fiado en segundos, registra
+                los abonos y te recuerda a quién cobrarle.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="https://play.google.com/store/apps/details?id=com.fragozo.saldo" target="_blank"
+                    rel="noopener noreferrer"
+                    class="bg-white text-blue-900 px-8 py-4 rounded-xl text-lg font-bold hover:bg-gray-100 transition shadow-lg inline-flex items-center justify-center">
+                    <i class="fab fa-google-play mr-2"></i> Descargar gratis
+                </a>
+                <a href="#como-funciona"
+                    class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-xl text-lg font-bold hover:bg-white hover:text-blue-900 transition">
+                    Ver cómo funciona
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="py-16 px-4 bg-white">
+            <div class="max-w-3xl mx-auto">
+                <h2 class="text-2xl md:text-3xl font-bold mb-6" style="color: #09184D;">¿Todavía anotas los fiados en un cuaderno?</h2>
+                <p class="text-gray-600 text-lg mb-4">
+                    El cuaderno de fiados es parte de la vida de muchas tiendas de barrio, misceláneas y panaderías. Pero con
+                    el tiempo se vuelve difícil de manejar: se pasan páginas, se olvidan abonos, la letra se confunde y al
+                    final del día no sabes con certeza cuánto te deben en total.
+                </p>
+                <p class="text-gray-600 text-lg mb-6">Con Saldo, el fiado queda ordenado y siempre contigo en el celular:</p>
+                <ul class="space-y-3 text-gray-700">
+                    <li class="flex items-start"><i class="fas fa-check-circle mr-3 mt-1" style="color: #09184D;"></i>Sabes en un vistazo quién te debe y cuánto.</li>
+                    <li class="flex items-start"><i class="fas fa-check-circle mr-3 mt-1" style="color: #09184D;"></i>Cada abono queda registrado, sin tachones ni cuentas a medias.</li>
+                    <li class="flex items-start"><i class="fas fa-check-circle mr-3 mt-1" style="color: #09184D;"></i>Te avisa con recordatorios para que no se te pase ningún cobro.</li>
+                    <li class="flex items-start"><i class="fas fa-check-circle mr-3 mt-1" style="color: #09184D;"></i>Funciona aunque no tengas internet en el momento.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="como-funciona" class="py-16 px-4 bg-gray-50 scroll-mt-16">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="text-2xl md:text-3xl font-bold text-center mb-10" style="color: #09184D;">Todo lo que necesitas para controlar tus fiados</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-white p-8 rounded-2xl border hover:shadow-xl transition">
+                        <div class="w-14 h-14 bg-blue-100 rounded-lg flex items-center justify-center text-blue-600 mb-5">
+                            <i class="fas fa-file-invoice-dollar text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Anota un fiado en segundos</h3>
+                        <p class="text-gray-600">Crea la ficha del cliente y registra la venta a crédito con su monto. El saldo
+                            pendiente y el historial se actualizan al instante.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-2xl border hover:shadow-xl transition">
+                        <div class="w-14 h-14 bg-green-100 rounded-lg flex items-center justify-center text-green-600 mb-5">
+                            <i class="fas fa-hand-holding-usd text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Registra cada abono</h3>
+                        <p class="text-gray-600">Cuando tu cliente paga, aunque sea una parte, anotas el abono y Saldo calcula
+                            el saldo que falta. Si paga de más, verás su saldo a favor.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-2xl border hover:shadow-xl transition">
+                        <div class="w-14 h-14 bg-purple-100 rounded-lg flex items-center justify-center text-purple-600 mb-5">
+                            <i class="fas fa-bell text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Recordatorios de cobro</h3>
+                        <p class="text-gray-600">Programa notificaciones locales para acordarte de cobrar, o pídeselo al
+                            asistente con IA: «recuérdame cobrarle a María José mañana a las 9».</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-2xl border hover:shadow-xl transition">
+                        <div class="w-14 h-14 bg-yellow-100 rounded-lg flex items-center justify-center text-yellow-600 mb-5">
+                            <i class="fas fa-users text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Clientes con límite de crédito</h3>
+                        <p class="text-gray-600">Guarda los datos de contacto de cada cliente y define un límite de crédito
+                            personalizado para controlar hasta cuánto le fías.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-2xl border hover:shadow-xl transition">
+                        <div class="w-14 h-14 bg-indigo-100 rounded-lg flex items-center justify-center text-indigo-600 mb-5">
+                            <i class="fas fa-cloud-upload-alt text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Funciona sin internet</h3>
+                        <p class="text-gray-600">Saldo es offline-first: tus fiados se guardan en el teléfono y, con Premium,
+                            se sincronizan automáticamente con la nube cuando vuelves a conectarte.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-2xl border hover:shadow-xl transition">
+                        <div class="w-14 h-14 bg-pink-100 rounded-lg flex items-center justify-center text-pink-600 mb-5">
+                            <i class="fas fa-robot text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Asistente con IA</h3>
+                        <p class="text-gray-600">Pregúntale quién te debe más o pídele que registre un abono a partir de la foto
+                            de un comprobante. La IA propone y tú confirmas antes de guardar.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 px-4 bg-white">
+            <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2 flex justify-center">
+                    <figure class="flex flex-col items-center">
+                        <div class="bg-black rounded-[2.2rem] p-3 shadow-2xl" style="max-width: 300px;">
+                            <img src="/saldo-web/assets/img/app-screenshot_es.webp" width="720" height="1560"
+                                loading="lazy" decoding="async" class="w-full h-auto rounded-[1.7rem]"
+                                alt="Captura de Saldo: resumen de deuda total, saldo a favor y lista de clientes con su saldo">
+                        </div>
+                        <figcaption class="mt-4 text-gray-500 text-sm text-center">Tu resumen de saldos, siempre a mano</figcaption>
+                    </figure>
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-2xl md:text-3xl font-bold mb-4" style="color: #09184D;">Tu cuaderno de fiados, pero más claro</h2>
+                    <p class="text-gray-600 text-lg mb-6">
+                        En la pantalla principal de Saldo ves la deuda total de tus clientes, el saldo a favor y la lista de
+                        cada persona con lo que debe o tiene a favor. Entra a la ficha de un cliente para ver su historial
+                        completo de créditos y abonos, con fechas y montos.
+                    </p>
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="flex items-center"><i class="fas fa-check mr-3" style="color: #09184D;"></i>Buscador de clientes para encontrarlos al instante.</li>
+                        <li class="flex items-center"><i class="fas fa-check mr-3" style="color: #09184D;"></i>Resumen de deuda total y saldo a favor.</li>
+                        <li class="flex items-center"><i class="fas fa-check mr-3" style="color: #09184D;"></i>Historial detallado de cada movimiento y abono.</li>
+                        <li class="flex items-center"><i class="fas fa-check mr-3" style="color: #09184D;"></i>Respaldo en la nube con Firebase (sincronización automática en Premium).</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 px-4 bg-gray-50">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-2xl md:text-3xl font-bold mb-10" style="color: #09184D;">Empieza a usar Saldo en 3 pasos</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
+                    <div class="bg-white p-6 rounded-2xl border">
+                        <div class="text-3xl font-extrabold mb-3" style="color: #09184D;">1</div>
+                        <h3 class="font-bold mb-2">Descarga la app</h3>
+                        <p class="text-gray-600">Instala Saldo gratis desde Google Play en tu teléfono Android.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border">
+                        <div class="text-3xl font-extrabold mb-3" style="color: #09184D;">2</div>
+                        <h3 class="font-bold mb-2">Registra clientes y fiados</h3>
+                        <p class="text-gray-600">Crea a tus clientes y anota cada venta a crédito con su monto y fecha.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border">
+                        <div class="text-3xl font-extrabold mb-3" style="color: #09184D;">3</div>
+                        <h3 class="font-bold mb-2">Anota abonos y cobra a tiempo</h3>
+                        <p class="text-gray-600">Registra los pagos, consulta quién te debe y apóyate en los recordatorios.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 px-4 bg-white">
+            <div class="max-w-3xl mx-auto">
+                <h2 class="text-2xl md:text-3xl font-bold mb-8 text-center" style="color: #09184D;">Preguntas frecuentes sobre la app para fiados</h2>
+                <div class="space-y-4">
+                    <details class="group border rounded-2xl p-6 transition open:shadow-md">
+                        <summary class="flex justify-between items-center gap-4 cursor-pointer font-semibold text-gray-900 select-none list-none [&::-webkit-details-marker]:hidden">
+                            <span>¿Cómo registro un fiado en Saldo?</span>
+                            <i class="fas fa-chevron-down text-gray-400 transition-transform duration-200 group-open:rotate-180"></i>
+                        </summary>
+                        <p class="mt-4 text-gray-600">Registra al cliente (puedes añadir su nombre, teléfono y un límite de crédito) y luego añade la venta a crédito con el monto. Saldo suma el fiado al saldo del cliente y lo muestra en el resumen de deuda total.</p>
+                    </details>
+                    <details class="group border rounded-2xl p-6 transition open:shadow-md">
+                        <summary class="flex justify-between items-center gap-4 cursor-pointer font-semibold text-gray-900 select-none list-none [&::-webkit-details-marker]:hidden">
+                            <span>¿Puedo anotar los abonos parciales de un fiado?</span>
+                            <i class="fas fa-chevron-down text-gray-400 transition-transform duration-200 group-open:rotate-180"></i>
+                        </summary>
+                        <p class="mt-4 text-gray-600">Sí. Cada abono que registres queda en el historial del cliente con su fecha y monto, y el saldo pendiente se actualiza automáticamente. Si un cliente paga de más, la app refleja el saldo a favor.</p>
+                    </details>
+                    <details class="group border rounded-2xl p-6 transition open:shadow-md">
+                        <summary class="flex justify-between items-center gap-4 cursor-pointer font-semibold text-gray-900 select-none list-none [&::-webkit-details-marker]:hidden">
+                            <span>¿Puedo poner un límite de crédito a cada cliente?</span>
+                            <i class="fas fa-chevron-down text-gray-400 transition-transform duration-200 group-open:rotate-180"></i>
+                        </summary>
+                        <p class="mt-4 text-gray-600">Sí. Saldo permite configurar límites de crédito personalizados por cliente para que sepas cuánto le fías a cada persona y lleves un control más seguro de tu fiado.</p>
+                    </details>
+                    <details class="group border rounded-2xl p-6 transition open:shadow-md">
+                        <summary class="flex justify-between items-center gap-4 cursor-pointer font-semibold text-gray-900 select-none list-none [&::-webkit-details-marker]:hidden">
+                            <span>¿Saldo sirve para una tienda de barrio, miscelánea o panadería?</span>
+                            <i class="fas fa-chevron-down text-gray-400 transition-transform duration-200 group-open:rotate-180"></i>
+                        </summary>
+                        <p class="mt-4 text-gray-600">Sí. Saldo está pensada para tiendas, misceláneas, panaderías, ferreterías, papelerías y otros negocios pequeños que venden a crédito o fían a sus clientes de confianza.</p>
+                    </details>
+                    <details class="group border rounded-2xl p-6 transition open:shadow-md">
+                        <summary class="flex justify-between items-center gap-4 cursor-pointer font-semibold text-gray-900 select-none list-none [&::-webkit-details-marker]:hidden">
+                            <span>¿La app funciona sin internet?</span>
+                            <i class="fas fa-chevron-down text-gray-400 transition-transform duration-200 group-open:rotate-180"></i>
+                        </summary>
+                        <p class="mt-4 text-gray-600">Sí. Saldo funciona sin conexión: los clientes, fiados y abonos se guardan en tu teléfono. En el plan Premium los datos se sincronizan automáticamente con la nube (Firebase) cuando vuelves a tener internet; en el plan Gratuito puedes hacer respaldos manuales.</p>
+                    </details>
+                    <details class="group border rounded-2xl p-6 transition open:shadow-md">
+                        <summary class="flex justify-between items-center gap-4 cursor-pointer font-semibold text-gray-900 select-none list-none [&::-webkit-details-marker]:hidden">
+                            <span>¿Saldo es gratis?</span>
+                            <i class="fas fa-chevron-down text-gray-400 transition-transform duration-200 group-open:rotate-180"></i>
+                        </summary>
+                        <p class="mt-4 text-gray-600">Sí. Saldo se descarga gratis en Google Play. El plan Gratuito incluye anuncios y las funciones básicas; el plan Premium añade clientes ilimitados, sincronización automática, sin anuncios y una cuota ampliada del asistente con IA.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 px-4 bg-gray-50">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="text-2xl md:text-3xl font-bold text-center mb-8" style="color: #09184D;">También te puede interesar</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <a href="/saldo-web/control-de-deudas-clientes/" class="block bg-white border rounded-2xl p-6 hover:shadow-lg transition">
+                        <h3 class="text-lg font-bold mb-2" style="color: #09184D;">Control de deudas de clientes</h3>
+                        <p class="text-gray-600 text-sm">Lleva el control de cuánto te debe cada cliente y el historial de cada abono.</p>
+                    </a>
+                    <a href="/saldo-web/recordatorios-de-pago/" class="block bg-white border rounded-2xl p-6 hover:shadow-lg transition">
+                        <h3 class="text-lg font-bold mb-2" style="color: #09184D;">Recordatorios de pago</h3>
+                        <p class="text-gray-600 text-sm">Programa avisos de cobro y no dejes que se te pase ningún pago.</p>
+                    </a>
+                    <a href="/saldo-web/creditos-pequenos-negocios/" class="block bg-white border rounded-2xl p-6 hover:shadow-lg transition">
+                        <h3 class="text-lg font-bold mb-2" style="color: #09184D;">Créditos para pequeños negocios</h3>
+                        <p class="text-gray-600 text-sm">La herramienta para gestionar ventas a crédito en tu tienda o emprendimiento.</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 px-4 gradient-bg text-white">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-2xl md:text-3xl font-bold mb-4">Deja el cuaderno de fiados y cobra con orden</h2>
+                <p class="text-blue-100/90 text-lg mb-8">Descarga Saldo gratis en tu Android y ten los fiados de tus clientes bajo control.</p>
+                <a href="https://play.google.com/store/apps/details?id=com.fragozo.saldo" target="_blank"
+                    rel="noopener noreferrer"
+                    class="bg-white text-blue-900 px-8 py-4 rounded-xl font-bold hover:bg-gray-100 transition inline-flex items-center">
+                    <i class="fab fa-google-play mr-2"></i> Descargar Saldo gratis
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 text-gray-400 py-10 px-4 text-sm">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+            <span class="text-white text-xl font-bold italic"><i class="fas fa-wallet mr-2"></i>Saldo</span>
+            <div class="flex flex-wrap justify-center items-center gap-x-6 gap-y-2">
+                <a href="/saldo-web/" class="hover:text-white transition">Inicio</a>
+                <a href="/saldo-web/#faq" class="hover:text-white transition">FAQ</a>
+                <a href="/saldo-web/legal/index.html?lang=es&doc=privacy" class="hover:text-white transition">Privacidad</a>
+                <a href="/saldo-web/legal/index.html?lang=es&doc=terms" class="hover:text-white transition">Términos</a>
+                <a href="mailto:alejo.fragozo@gmail.com" class="hover:text-white transition">Soporte</a>
+                <a href="https://www.youtube.com/@saldoappoficial" target="_blank" rel="noopener noreferrer"
+                    class="hover:text-white transition" aria-label="YouTube de Saldo"><i class="fab fa-youtube text-lg"></i></a>
+            </div>
+        </div>
+        <div class="max-w-6xl mx-auto border-t border-gray-800 mt-8 pt-6 text-center">
+            &copy; 2026 Saldo. Todos los derechos reservados.
+        </div>
+    </footer>
+
+</body>
+
+</html>

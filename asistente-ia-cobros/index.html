@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asistente con IA para tus cobros y comprobantes | Saldo</title>
+    <meta name="description"
+        content="Pregunta quién te debe más, registra un abono desde la foto de un comprobante o pide un recordatorio por chat. La IA propone y tú confirmas.">
+    <link rel="canonical" href="https://alejandrofragozo.github.io/saldo-web/asistente-ia-cobros/">
+    <link rel="alternate" hreflang="es" href="https://alejandrofragozo.github.io/saldo-web/asistente-ia-cobros/">
+    <link rel="alternate" hreflang="x-default" href="https://alejandrofragozo.github.io/saldo-web/asistente-ia-cobros/">
+    <meta name="theme-color" content="#09184D">
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Saldo" />
+    <meta property="og:locale" content="es_CO" />
+    <meta property="og:title" content="Asistente con IA para tus cobros y comprobantes | Saldo" />
+    <meta property="og:description"
+        content="Pregunta quién te debe más, registra un abono desde la foto de un comprobante o pide un recordatorio por chat. La IA propone y tú confirmas." />
+    <meta property="og:image" content="https://alejandrofragozo.github.io/saldo-web/assets/img/og-image.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Saldo: asistente con IA para cobros y comprobantes" />
+    <meta property="og:url" content="https://alejandrofragozo.github.io/saldo-web/asistente-ia-cobros/" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Asistente con IA para tus cobros y comprobantes | Saldo" />
+    <meta name="twitter:description"
+        content="Pregunta quién te debe más, registra un abono desde la foto de un comprobante o pide un recordatorio por chat. La IA propone y tú confirmas." />
+    <meta name="twitter:image" content="https://alejandrofragozo.github.io/saldo-web/assets/img/og-image.jpg" />
+
+    <link rel="stylesheet" href="/saldo-web/assets/css/site.css">
+    <link rel="icon" type="image/png" href="/saldo-web/assets/img/favicon.png">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebPage",
+                "@id": "https://alejandrofragozo.github.io/saldo-web/asistente-ia-cobros/#webpage",
+                "url": "https://alejandrofragozo.github.io/saldo-web/asistente-ia-cobros/",
+                "name": "Asistente con IA para tus cobros y comprobantes | Saldo",
+                "description": "Pregunta quién te debe más, registra un abono desde la foto de un comprobante o pide un recordatorio por chat. La IA propone y tú confirmas.",
+                "inLanguage": "es",
+                "isPartOf": { "@id": "https://alejandrofragozo.github.io/saldo-web/#website" },
+                "about": { "@id": "https://alejandrofragozo.github.io/saldo-web/#app" }
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Saldo",
+                        "item": "https://alejandrofragozo.github.io/saldo-web/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Asistente con IA para cobros",
+                        "item": "https://alejandrofragozo.github.io/saldo-web/asistente-ia-cobros/"
+                    }
+                ]
+            },
+            {
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "¿Qué puedo hacer con el asistente con IA de Saldo?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Puedes hacerle preguntas sobre tus saldos en tus propias palabras (por ejemplo, quién te debe más o cuánto te debe María José), pedirle recordatorios por chat y registrar un abono a partir de la foto de un comprobante de pago."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿La IA puede modificar mis cuentas sin mi permiso?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "No. El asistente interpreta y propone, pero ninguna acción modifica tus datos sin tu confirmación explícita. Antes de guardar un abono o un recordatorio, tú revisas la propuesta y confirmas."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Necesito internet para usar el asistente con IA?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sí, el asistente con IA necesita conexión a internet para procesar tus preguntas e imágenes. El resto de la app, como registrar clientes, ventas a crédito y abonos, funciona sin conexión."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿El asistente con IA es gratis?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "El asistente está disponible en el plan Gratuito con preguntas de muestra y en el plan Premium con cuotas mensuales ampliadas. El plan Premium también incluye clientes ilimitados, sincronización automática y sin anuncios."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Puedo registrar un pago con la foto de un comprobante?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sí. Adjunta una foto del comprobante de pago y la IA detecta el monto, la fecha y el cliente para proponer el registro del abono. Tú confirmas antes de guardarlo. Tus imágenes se procesan solo para atender la solicitud, según la política de privacidad."
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+    </script>
+</head>
+
+<body class="bg-gray-50 text-gray-900 font-sans">
+
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center gap-4">
+                <a href="/saldo-web/" class="flex items-center" aria-label="Saldo - inicio">
+                    <span class="text-2xl font-bold" style="color: #09184D;"><i class="fas fa-wallet mr-2"></i>Saldo</span>
+                </a>
+                <div class="hidden md:flex items-center space-x-6 text-sm font-medium text-gray-600">
+                    <a href="/saldo-web/#features" class="hover:text-blue-600">Funciones</a>
+                    <a href="/saldo-web/#plans" class="hover:text-blue-600">Planes</a>
+                    <a href="/saldo-web/#faq" class="hover:text-blue-600">Preguntas frecuentes</a>
+                </div>
+                <a href="https://play.google.com/store/apps/details?id=com.fragozo.saldo" target="_blank"
+                    rel="noopener noreferrer"
+                    class="gradient-bg text-white px-5 py-2 rounded-full font-semibold hover:opacity-90 transition text-sm whitespace-nowrap">
+                    Descargar
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="gradient-bg text-white py-16 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <p class="text-blue-200 text-sm mb-4">
+                <a href="/saldo-web/" class="underline hover:text-white">Inicio</a> <span class="mx-1">›</span> Asistente con IA para cobros
+            </p>
+            <h1 class="text-3xl md:text-5xl font-extrabold mb-6">Tu asistente con IA para cobros: pregunta, registra y cobra</h1>
+            <p class="text-lg md:text-xl opacity-90 max-w-2xl mx-auto mb-8">
+                El asistente con IA de Saldo te deja pedir en tus palabras lo que necesitas: consultar tus saldos, preparar
+                recordatorios y registrar un pago desde la foto de un comprobante. La IA interpreta y propone; tú siempre
+                confirmas antes de guardar.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="https://play.google.com/store/apps/details?id=com.fragozo.saldo" target="_blank"
+                    rel="noopener noreferrer"
+                    class="bg-white text-blue-900 px-8 py-4 rounded-xl text-lg font-bold hover:bg-gray-100 transition shadow-lg inline-flex items-center justify-center">
+                    <i class="fab fa-google-play mr-2"></i> Descargar gratis
+                </a>
+                <a href="#asistente"
+                    class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-xl text-lg font-bold hover:bg-white hover:text-blue-900 transition">
+                    Ver cómo funciona
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="py-16 px-4 bg-white">
+            <div class="max-w-3xl mx-auto">
+                <h2 class="text-2xl md:text-3xl font-bold mb-6" style="color: #09184D;">Atender el negocio y llevar las cuentas al mismo tiempo es difícil</h2>
+                <p class="text-gray-600 text-lg mb-4">
+                    Mientras atiendes a un cliente, otro paga, llega un comprobante por mensaje y alguien pregunta cuánto
+                    debe. Entre tantas cosas, registrar cada movimiento a mano en el celular puede volverse lento.
+                </p>
+                <p class="text-gray-600 text-lg mb-6">
+                    El asistente con IA de Saldo te ayuda a registrar y consultar tus cuentas hablando o escribiendo como lo
+                    harías con una persona de confianza. Tú pides, la IA prepara la propuesta y tú confirmas antes de que se
+                    guarde cualquier cambio.
+                </p>
+                <ul class="space-y-3 text-gray-700">
+                    <li class="flex items-start"><i class="fas fa-check-circle mr-3 mt-1" style="color: #09184D;"></i>Pregunta quién te debe más o cuánto te debe un cliente.</li>
+                    <li class="flex items-start"><i class="fas fa-check-circle mr-3 mt-1" style="color: #09184D;"></i>Pide un recordatorio de cobro por chat, con fecha y hora.</li>
+                    <li class="flex items-start"><i class="fas fa-check-circle mr-3 mt-1" style="color: #09184D;"></i>Adjunta la foto de un comprobante para registrar el abono en segundos.</li>
+                    <li class="flex items-start"><i class="fas fa-check-circle mr-3 mt-1" style="color: #09184D;"></i>Ninguna acción modifica tus datos sin tu confirmación explícita.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="asistente" class="py-16 px-4 bg-gray-50 scroll-mt-16">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="text-2xl md:text-3xl font-bold text-center mb-10" style="color: #09184D;">Tres capacidades del asistente con IA</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-white p-8 rounded-2xl border hover:shadow-xl transition">
+                        <div class="w-14 h-14 bg-blue-100 rounded-lg flex items-center justify-center text-blue-600 mb-5">
+                            <i class="fas fa-comments text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Pregunta en tus palabras</h3>
+                        <p class="text-gray-600">«¿Quién me debe más?» o «¿Cuánto me debe María José?». Respuestas claras con la
+                            información de tu libro de saldos.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-2xl border hover:shadow-xl transition">
+                        <div class="w-14 h-14 bg-purple-100 rounded-lg flex items-center justify-center text-purple-600 mb-5">
+                            <i class="fas fa-bell text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Recordatorios por chat</h3>
+                        <p class="text-gray-600">«Recuérdame cobrarle a María José mañana a las 9». La IA prepara la tarjeta del
+                            recordatorio y tú solo confirmas.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-2xl border hover:shadow-xl transition">
+                        <div class="w-14 h-14 bg-green-100 rounded-lg flex items-center justify-center text-green-600 mb-5">
+                            <i class="fas fa-camera text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Comprobantes con IA</h3>
+                        <p class="text-gray-600">Adjunta una foto del pago y la IA detecta el monto, la fecha y el cliente para
+                            registrarlo en segundos, con tu confirmación.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 px-4 bg-white">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="text-2xl md:text-3xl font-bold text-center mb-10" style="color: #09184D;">Míralo en acción</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 max-w-5xl mx-auto items-start mb-14">
+                    <figure class="flex flex-col items-center">
+                        <div class="bg-black rounded-[2.2rem] p-2.5 shadow-2xl" style="max-width: 250px;">
+                            <img src="/saldo-web/assets/img/ai-chat_es.webp" width="540" height="1170"
+                                loading="lazy" decoding="async" class="w-full h-auto rounded-[1.7rem]"
+                                alt="Asistente de Saldo respondiendo preguntas sobre los saldos">
+                        </div>
+                        <figcaption class="mt-4 text-center text-gray-600 text-sm font-semibold">Preguntas sobre tus saldos</figcaption>
+                    </figure>
+                    <figure class="flex flex-col items-center">
+                        <div class="bg-black rounded-[2.2rem] p-2.5 shadow-2xl" style="max-width: 250px;">
+                            <img src="/saldo-web/assets/img/ai-reminder_es.webp" width="540" height="1170"
+                                loading="lazy" decoding="async" class="w-full h-auto rounded-[1.7rem]"
+                                alt="Asistente de Saldo preparando un recordatorio de cobro con confirmación">
+                        </div>
+                        <figcaption class="mt-4 text-center text-gray-600 text-sm font-semibold">Recordatorios con confirmación</figcaption>
+                    </figure>
+                    <figure class="flex flex-col items-center">
+                        <div class="bg-black rounded-[2.2rem] p-2.5 shadow-2xl" style="max-width: 250px;">
+                            <img src="/saldo-web/assets/img/ai-receipt_es.webp" width="540" height="1170"
+                                loading="lazy" decoding="async" class="w-full h-auto rounded-[1.7rem]"
+                                alt="Asistente de Saldo leyendo un comprobante de pago">
+                        </div>
+                        <figcaption class="mt-4 text-center text-gray-600 text-sm font-semibold">Lectura de comprobantes</figcaption>
+                    </figure>
+                </div>
+
+                <div class="max-w-4xl mx-auto bg-gray-50 border rounded-3xl p-8 md:p-10 flex flex-col md:flex-row items-center gap-8">
+                    <div class="w-full max-w-[220px] flex-shrink-0">
+                        <video class="w-full h-auto rounded-2xl shadow-2xl border bg-black"
+                            controls muted loop playsinline preload="metadata"
+                            poster="/saldo-web/assets/video/saldo-asistente-ia-poster.jpg"
+                            aria-label="Video del asistente con IA de Saldo">
+                            <source src="/saldo-web/assets/video/saldo-asistente-ia.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="text-center md:text-left">
+                        <h3 class="text-2xl font-bold mb-4" style="color: #09184D;">Un video de 20 segundos</h3>
+                        <p class="text-gray-600 mb-6">Así se ve el asistente respondiendo sobre tus saldos, preparando un
+                            recordatorio y leyendo un comprobante. La IA interpreta y propone; tú siempre confirmas antes de
+                            guardar.</p>
+                        <a href="https://play.google.com/store/apps/details?id=com.fragozo.saldo" target="_blank"
+                            rel="noopener noreferrer"
+                            class="gradient-bg text-white px-6 py-3 rounded-xl font-bold hover:opacity-90 transition inline-flex items-center">
+                            <i class="fab fa-google-play mr-2"></i> Probar en Google Play
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 px-4 bg-gray-50">
+            <div class="max-w-4xl mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-white p-8 rounded-2xl border">
+                        <h2 class="text-xl font-bold mb-3" style="color: #09184D;"><i class="fas fa-user-shield mr-2"></i>Tú siempre confirmas</h2>
+                        <p class="text-gray-600">El asistente funciona por confirmación explícita: ninguna acción modifica tus
+                            datos ni crea registros sin que tú lo apruebes. Antes de guardar un abono o un recordatorio, revisas
+                            la tarjeta con los datos detectados.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-2xl border">
+                        <h2 class="text-xl font-bold mb-3" style="color: #09184D;"><i class="fas fa-lock mr-2"></i>Privacidad y conexión</h2>
+                        <p class="text-gray-600">Para responder, tu pregunta o imagen se envía al proveedor de IA y las
+                            consultas no se almacenan en los servidores de Saldo. El asistente requiere conexión a internet; el
+                            resto de la app funciona sin conexión. Más detalles en la <a href="/saldo-web/legal/index.html?lang=es&doc=privacy" class="underline">política de privacidad</a>.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 px-4 bg-white">
+            <div class="max-w-3xl mx-auto">
+                <h2 class="text-2xl md:text-3xl font-bold mb-8 text-center" style="color: #09184D;">Preguntas frecuentes sobre el asistente con IA</h2>
+                <div class="space-y-4">
+                    <details class="group border rounded-2xl p-6 transition open:shadow-md">
+                        <summary class="flex justify-between items-center gap-4 cursor-pointer font-semibold text-gray-900 select-none list-none [&::-webkit-details-marker]:hidden">
+                            <span>¿Qué puedo hacer con el asistente con IA de Saldo?</span>
+                            <i class="fas fa-chevron-down text-gray-400 transition-transform duration-200 group-open:rotate-180"></i>
+                        </summary>
+                        <p class="mt-4 text-gray-600">Puedes hacerle preguntas sobre tus saldos en tus propias palabras (por ejemplo, quién te debe más o cuánto te debe María José), pedirle recordatorios por chat y registrar un abono a partir de la foto de un comprobante de pago.</p>
+                    </details>
+                    <details class="group border rounded-2xl p-6 transition open:shadow-md">
+                        <summary class="flex justify-between items-center gap-4 cursor-pointer font-semibold text-gray-900 select-none list-none [&::-webkit-details-marker]:hidden">
+                            <span>¿La IA puede modificar mis cuentas sin mi permiso?</span>
+                            <i class="fas fa-chevron-down text-gray-400 transition-transform duration-200 group-open:rotate-180"></i>
+                        </summary>
+                        <p class="mt-4 text-gray-600">No. El asistente interpreta y propone, pero ninguna acción modifica tus datos sin tu confirmación explícita. Antes de guardar un abono o un recordatorio, tú revisas la propuesta y confirmas.</p>
+                    </details>
+                    <details class="group border rounded-2xl p-6 transition open:shadow-md">
+                        <summary class="flex justify-between items-center gap-4 cursor-pointer font-semibold text-gray-900 select-none list-none [&::-webkit-details-marker]:hidden">
+                            <span>¿Necesito internet para usar el asistente con IA?</span>
+                            <i class="fas fa-chevron-down text-gray-400 transition-transform duration-200 group-open:rotate-180"></i>
+                        </summary>
+                        <p class="mt-4 text-gray-600">Sí, el asistente con IA necesita conexión a internet para procesar tus preguntas e imágenes. El resto de la app, como registrar clientes, ventas a crédito y abonos, funciona sin conexión.</p>
+                    </details>
+                    <details class="group border rounded-2xl p-6 transition open:shadow-md">
+                        <summary class="flex justify-between items-center gap-4 cursor-pointer font-semibold text-gray-900 select-none list-none [&::-webkit-details-marker]:hidden">
+                            <span>¿El asistente con IA es gratis?</span>
+                            <i class="fas fa-chevron-down text-gray-400 transition-transform duration-200 group-open:rotate-180"></i>
+                        </summary>
+                        <p class="mt-4 text-gray-600">El asistente está disponible en el plan Gratuito con preguntas de muestra y en el plan Premium con cuotas mensuales ampliadas. El plan Premium también incluye clientes ilimitados, sincronización automática y sin anuncios.</p>
+                    </details>
+                    <details class="group border rounded-2xl p-6 transition open:shadow-md">
+                        <summary class="flex justify-between items-center gap-4 cursor-pointer font-semibold text-gray-900 select-none list-none [&::-webkit-details-marker]:hidden">
+                            <span>¿Puedo registrar un pago con la foto de un comprobante?</span>
+                            <i class="fas fa-chevron-down text-gray-400 transition-transform duration-200 group-open:rotate-180"></i>
+                        </summary>
+                        <p class="mt-4 text-gray-600">Sí. Adjunta una foto del comprobante de pago y la IA detecta el monto, la fecha y el cliente para proponer el registro del abono. Tú confirmas antes de guardarlo. Tus imágenes se procesan solo para atender la solicitud, según la política de privacidad.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 px-4 bg-gray-50">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="text-2xl md:text-3xl font-bold text-center mb-8" style="color: #09184D;">También te puede interesar</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <a href="/saldo-web/quien-me-debe/" class="block bg-white border rounded-2xl p-6 hover:shadow-lg transition">
+                        <h3 class="text-lg font-bold mb-2" style="color: #09184D;">¿Quién me debe?</h3>
+                        <p class="text-gray-600 text-sm">Responde en segundos quién te debe, cuánto y desde cuándo.</p>
+                    </a>
+                    <a href="/saldo-web/recordatorios-de-pago/" class="block bg-white border rounded-2xl p-6 hover:shadow-lg transition">
+                        <h3 class="text-lg font-bold mb-2" style="color: #09184D;">Recordatorios de pago</h3>
+                        <p class="text-gray-600 text-sm">Programa avisos de cobro y no dejes que se te pase ningún pago.</p>
+                    </a>
+                    <a href="/saldo-web/control-de-deudas-clientes/" class="block bg-white border rounded-2xl p-6 hover:shadow-lg transition">
+                        <h3 class="text-lg font-bold mb-2" style="color: #09184D;">Control de deudas de clientes</h3>
+                        <p class="text-gray-600 text-sm">Lleva el control de cuánto te debe cada cliente y su historial.</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 px-4 gradient-bg text-white">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-2xl md:text-3xl font-bold mb-4">Deja que la IA te ayude con tus cobros</h2>
+                <p class="text-blue-100/90 text-lg mb-8">Descarga Saldo gratis en tu Android y prueba el asistente con IA.</p>
+                <a href="https://play.google.com/store/apps/details?id=com.fragozo.saldo" target="_blank"
+                    rel="noopener noreferrer"
+                    class="bg-white text-blue-900 px-8 py-4 rounded-xl font-bold hover:bg-gray-100 transition inline-flex items-center">
+                    <i class="fab fa-google-play mr-2"></i> Descargar Saldo gratis
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 text-gray-400 py-10 px-4 text-sm">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+            <span class="text-white text-xl font-bold italic"><i class="fas fa-wallet mr-2"></i>Saldo</span>
+            <div class="flex flex-wrap justify-center items-center gap-x-6 gap-y-2">
+                <a href="/saldo-web/" class="hover:text-white transition">Inicio</a>
+                <a href="/saldo-web/#faq" class="hover:text-white transition">FAQ</a>
+                <a href="/saldo-web/legal/index.html?lang=es&doc=privacy" class="hover:text-white transition">Privacidad</a>
+                <a href="/saldo-web/legal/index.html?lang=es&doc=terms" class="hover:text-white transition">Términos</a>
+                <a href="mailto:alejo.fragozo@gmail.com" class="hover:text-white transition">Soporte</a>
+                <a href="https://www.youtube.com/@saldoappoficial" target="_blank" rel="noopener noreferrer"
+                    class="hover:text-white transition" aria-label="YouTube de Saldo"><i class="fab fa-youtube text-lg"></i></a>
+            </div>
+        </div>
+        <div class="max-w-6xl mx-auto border-t border-gray-800 mt-8 pt-6 text-center">
+            &copy; 2026 Saldo. Todos los derechos reservados.
+        </div>
+    </footer>
+
+</body>
+
+</html>

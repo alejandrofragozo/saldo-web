@@ -94,10 +94,12 @@
                         <i class="fas fa-wallet mr-2"></i>Saldo
                     </span>
                 </a>
-                <!-- Menú Desktop - visible en pantallas medianas y grandes -->
-                <div class="hidden md:flex space-x-8">
+                <!-- Menú Desktop - visible en pantallas grandes -->
+                <div class="hidden lg:flex space-x-8">
                     <a href="#features" class="text-gray-600 hover:text-blue-600 font-medium"
                         data-i18n="nav_features">Funciones</a>
+                    <a href="#assistant" class="text-gray-600 hover:text-blue-600 font-medium"
+                        data-i18n="nav_assistant">Asistente IA</a>
                     <a href="#plans" class="text-gray-600 hover:text-blue-600 font-medium"
                         data-i18n="nav_plans">Planes</a>
                     <a href="legal/index.html?lang=es&doc=terms" class="text-gray-600 hover:text-blue-600 font-medium"
@@ -125,21 +127,26 @@
                         Descargar
                     </a>
 
-                    <!-- Botón Hamburguesa - visible solo en móvil -->
+                    <!-- Botón Hamburguesa - visible en móvil y tablet -->
                     <button onclick="toggleMobileMenu()"
-                        class="md:hidden text-gray-600 hover:text-blue-600 text-2xl p-2" style="color: #09184D">
+                        class="lg:hidden text-gray-600 hover:text-blue-600 text-2xl p-2" style="color: #09184D">
                         <i class="fas fa-bars" id="menu-icon"></i>
                     </button>
                 </div>
             </div>
 
-            <!-- Menú Móvil - se despliega al hacer clic en hamburguesa -->
-            <div id="mobile-menu" class="md:hidden pb-4 border-t border-gray-100">
+            <!-- Menú Hamburguesa - se despliega al hacer clic -->
+            <div id="mobile-menu" class="lg:hidden pb-4 border-t border-gray-100">
                 <div class="flex flex-col space-y-3 pt-4">
                     <a href="#features" onclick="closeMobileMenu()"
                         class="text-gray-600 hover:text-blue-600 font-medium px-2 py-2 hover:bg-gray-50 rounded-lg transition">
                         <i class="fas fa-th-large mr-3 w-6 text-blue-500"></i> <span
                             data-i18n="nav_features">Funciones</span>
+                    </a>
+                    <a href="#assistant" onclick="closeMobileMenu()"
+                        class="text-gray-600 hover:text-blue-600 font-medium px-2 py-2 hover:bg-gray-50 rounded-lg transition">
+                        <i class="fas fa-robot mr-3 w-6 text-indigo-500"></i> <span
+                            data-i18n="nav_assistant">Asistente IA</span>
                     </a>
                     <a href="#plans" onclick="closeMobileMenu()"
                         class="text-gray-600 hover:text-blue-600 font-medium px-2 py-2 hover:bg-gray-50 rounded-lg transition">
@@ -170,6 +177,14 @@
     <!-- Hero Section -->
     <header class="gradient-bg text-white py-20 px-4">
         <div class="max-w-7xl mx-auto text-center">
+            <a href="#assistant"
+                class="inline-flex items-center gap-2 bg-white/10 border border-white/20 hover:bg-white/20 transition text-white text-sm md:text-base font-semibold px-4 py-2 rounded-full mb-6">
+                <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-white/15">
+                    <i class="fas fa-robot text-xs"></i>
+                </span>
+                <span data-i18n="hero_badge">Nuevo: Asistente con IA disponible</span>
+                <i class="fas fa-arrow-right text-xs opacity-80"></i>
+            </a>
             <h1 class="text-4xl md:text-6xl font-extrabold mb-6" data-i18n="hero_title">Controla las deudas de tu
                 negocio con facilidad</h1>
             <p class="text-xl md:text-2xl mb-10 opacity-90 max-w-3xl mx-auto" data-i18n="hero_subtitle">
@@ -305,6 +320,137 @@
                         importante.</p>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <!-- AI Assistant Section -->
+    <section id="assistant" class="py-20 px-4 scroll-mt-16"
+        style="background: linear-gradient(160deg, #09184D 0%, #13245f 55%, #1a2d6b 100%);">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-14">
+                <span
+                    class="inline-flex items-center gap-2 bg-white/10 text-blue-200 px-3 py-1 rounded-full text-sm font-semibold mb-4 uppercase tracking-wider">
+                    <i class="fas fa-robot"></i> <span data-i18n="assistant_badge">Novedad</span>
+                </span>
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4" data-i18n="assistant_title">Tu asistente de
+                    saldos con IA</h2>
+                <p class="text-blue-100/80 text-lg max-w-3xl mx-auto" data-i18n="assistant_subtitle">Pregúntale lo que
+                    quieras sobre tus cuentas, pídele recordatorios o adjunta un comprobante. La IA interpreta y
+                    propone; tú siempre confirmas antes de guardar.</p>
+            </div>
+
+            <!-- Capacidades -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto mb-16">
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-6">
+                    <div class="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center text-blue-200 mb-4">
+                        <i class="fas fa-comments text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2" data-i18n="assistant_feature1_title">Pregunta en tus
+                        palabras</h3>
+                    <p class="text-blue-100/80 text-sm leading-relaxed" data-i18n="assistant_feature1_desc">"¿Quién me
+                        debe más?" o "¿Cuánto me debe María José?". Respuestas claras con la información de tu libro de
+                        saldos.</p>
+                </div>
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-6">
+                    <div class="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center text-blue-200 mb-4">
+                        <i class="fas fa-bell text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2" data-i18n="assistant_feature2_title">Recordatorios por
+                        chat</h3>
+                    <p class="text-blue-100/80 text-sm leading-relaxed" data-i18n="assistant_feature2_desc">"Recuérdame
+                        cobrarle a María José mañana a las 9". La IA prepara la tarjeta y tú solo confirmas.</p>
+                </div>
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-6">
+                    <div class="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center text-blue-200 mb-4">
+                        <i class="fas fa-camera text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2" data-i18n="assistant_feature3_title">Comprobantes con
+                        IA</h3>
+                    <p class="text-blue-100/80 text-sm leading-relaxed" data-i18n="assistant_feature3_desc">Adjunta una
+                        foto del pago y detecta el monto, la fecha y el cliente para registrarlo en segundos.</p>
+                </div>
+            </div>
+
+            <!-- Capturas reales de la app -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 max-w-5xl mx-auto items-start">
+                <figure class="flex flex-col items-center">
+                    <div class="bg-black rounded-[2.2rem] p-2.5 shadow-2xl transform hover:-translate-y-2 transition duration-500"
+                        style="box-shadow: 0 25px 50px rgba(0,0,0,0.45); max-width: 250px;">
+                        <img id="ai-shot-chat" src="assets/img/ai-chat_es.png" alt="Preguntas sobre tus saldos"
+                            data-i18n-alt="assistant_shot1_caption" class="w-full h-auto rounded-[1.7rem]"
+                            loading="lazy">
+                    </div>
+                    <figcaption class="mt-4 text-center text-blue-200 text-sm font-semibold">
+                        <i class="fas fa-comments mr-2"></i><span data-i18n="assistant_shot1_caption">Preguntas sobre tus
+                            saldos</span>
+                    </figcaption>
+                </figure>
+                <figure class="flex flex-col items-center">
+                    <div class="bg-black rounded-[2.2rem] p-2.5 shadow-2xl transform hover:-translate-y-2 transition duration-500"
+                        style="box-shadow: 0 25px 50px rgba(0,0,0,0.45); max-width: 250px;">
+                        <img id="ai-shot-reminder" src="assets/img/ai-reminder_es.png"
+                            alt="Recordatorios con confirmación" data-i18n-alt="assistant_shot2_caption"
+                            class="w-full h-auto rounded-[1.7rem]" loading="lazy">
+                    </div>
+                    <figcaption class="mt-4 text-center text-blue-200 text-sm font-semibold">
+                        <i class="fas fa-bell mr-2"></i><span data-i18n="assistant_shot2_caption">Recordatorios con
+                            confirmación</span>
+                    </figcaption>
+                </figure>
+                <figure class="flex flex-col items-center">
+                    <div class="bg-black rounded-[2.2rem] p-2.5 shadow-2xl transform hover:-translate-y-2 transition duration-500"
+                        style="box-shadow: 0 25px 50px rgba(0,0,0,0.45); max-width: 250px;">
+                        <img id="ai-shot-receipt" src="assets/img/ai-receipt_es.png" alt="Lectura de comprobantes"
+                            data-i18n-alt="assistant_shot3_caption" class="w-full h-auto rounded-[1.7rem]"
+                            loading="lazy">
+                    </div>
+                    <figcaption class="mt-4 text-center text-blue-200 text-sm font-semibold">
+                        <i class="fas fa-camera mr-2"></i><span data-i18n="assistant_shot3_caption">Lectura de
+                            comprobantes</span>
+                    </figcaption>
+                </figure>
+            </div>
+
+            <!-- Video y llamada a la acción -->
+            <div
+                class="mt-20 max-w-5xl mx-auto bg-white/5 border border-white/10 rounded-3xl p-8 md:p-10 flex flex-col md:flex-row items-center gap-8">
+                <div class="w-full max-w-[260px] flex-shrink-0">
+                    <video id="ai-video"
+                        class="w-full h-auto rounded-2xl shadow-2xl border border-white/10 bg-black"
+                        controls muted loop playsinline preload="metadata"
+                        poster="assets/video/saldo-asistente-ia-poster.jpg"
+                        aria-label="Video del asistente con IA de Saldo" data-i18n-aria="assistant_video_aria">
+                        <source src="assets/video/saldo-asistente-ia.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="text-center md:text-left">
+                    <span class="text-blue-200 text-sm font-semibold uppercase tracking-wider"
+                        data-i18n="assistant_video_caption">Video de 20 segundos</span>
+                    <h3 class="text-2xl md:text-3xl font-bold text-white mt-2 mb-4" data-i18n="assistant_video_title">
+                        Míralo en acción</h3>
+                    <p class="text-blue-100/80 mb-6" data-i18n="assistant_video_desc">Así se ve el asistente
+                        respondiendo sobre tus saldos, preparando un recordatorio y leyendo un comprobante. Compártelo
+                        con otros comerciantes.</p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                        <a href="https://play.google.com/store/apps/details?id=com.fragozo.saldo" target="_blank"
+                            rel="noopener noreferrer"
+                            class="bg-white text-blue-900 px-6 py-3 rounded-xl font-bold hover:bg-gray-100 transition inline-flex items-center justify-center">
+                            <i class="fab fa-google-play mr-2"></i> <span data-i18n="assistant_cta">Probar en Google
+                                Play</span>
+                        </a>
+                        <a href="#plans"
+                            class="border-2 border-white/40 text-white px-6 py-3 rounded-xl font-bold hover:bg-white/10 transition inline-flex items-center justify-center">
+                            <span data-i18n="assistant_plans_cta">Ver planes</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <p class="text-center text-blue-100/70 text-sm mt-10 max-w-2xl mx-auto">
+                <i class="fas fa-info-circle mr-2"></i><span data-i18n="assistant_free_note">Disponible en el plan
+                    Gratuito con preguntas de muestra y en Premium con cuotas mensuales ampliadas. Sin anuncios en
+                    Premium.</span>
+            </p>
         </div>
     </section>
 
@@ -508,6 +654,18 @@
                     element.textContent = translations[key];
                 }
             });
+            document.querySelectorAll('[data-i18n-alt]').forEach(element => {
+                const key = element.getAttribute('data-i18n-alt');
+                if (translations[key]) {
+                    element.setAttribute('alt', translations[key]);
+                }
+            });
+            document.querySelectorAll('[data-i18n-aria]').forEach(element => {
+                const key = element.getAttribute('data-i18n-aria');
+                if (translations[key]) {
+                    element.setAttribute('aria-label', translations[key]);
+                }
+            });
             // Actualizar título de la página
             if (translations.title) {
                 document.title = translations.title;
@@ -521,6 +679,17 @@
                 img.src = `assets/img/app-screenshot_${lang}.png`;
                 img.alt = translations.preview_title || 'Captura de la app Saldo';
             }
+            const aiShots = {
+                'ai-shot-chat': 'ai-chat',
+                'ai-shot-reminder': 'ai-reminder',
+                'ai-shot-receipt': 'ai-receipt'
+            };
+            Object.entries(aiShots).forEach(([id, base]) => {
+                const shot = document.getElementById(id);
+                if (shot) {
+                    shot.src = `assets/img/${base}_${lang}.png`;
+                }
+            });
         }
 
         // Actualizar etiquetas meta para WhatsApp y redes sociales

@@ -157,7 +157,7 @@
                         "name": "¿Saldo es gratis?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Sí. Saldo se descarga gratis en Google Play. El plan Gratuito incluye anuncios y las funciones básicas; el plan Premium añade clientes ilimitados, sincronización automática, sin anuncios y una cuota ampliada del asistente con IA."
+                            "text": "Sí. Saldo se descarga gratis en Google Play. El plan Gratuito incluye anuncios, las funciones básicas y 5 consultas de texto y 2 comprobantes con IA de muestra. El plan Premium añade clientes ilimitados, sincronización automática, sin anuncios y el asistente con IA con 150 consultas y 60 comprobantes al mes."
                         }
                     },
                     {
@@ -198,6 +198,14 @@
                         "acceptedAnswer": {
                             "@type": "Answer",
                             "text": "Saldo está disponible para Android en Google Play. Los planes Premium se pagan dentro de la app a través de Google Play; los precios se muestran en pesos colombianos (COP) y pueden variar según tu país."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Cuántas consultas con IA incluye cada plan?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "El plan Gratuito incluye 5 consultas de texto y 2 comprobantes con IA de muestra (de por vida, sin renovación mensual). El plan Premium incluye 150 consultas de texto al mes (hasta 8 por día) y 60 comprobantes al mes (hasta 2 por día). Los cupos se renuevan por día y por mes a medianoche UTC. Los planes Premium mensual y anual tienen los mismos límites."
                         }
                     }
                 ]
@@ -573,9 +581,9 @@
             </div>
 
             <p class="text-center text-blue-100/70 text-sm mt-10 max-w-2xl mx-auto">
-                <i class="fas fa-info-circle mr-2"></i><span data-i18n="assistant_free_note">Disponible en el plan
-                    Gratuito con preguntas de muestra y en Premium con cuotas mensuales ampliadas. Sin anuncios en
-                    Premium.</span>
+                <i class="fas fa-info-circle mr-2"></i><span data-i18n="assistant_free_note">Plan Gratuito: 5 consultas
+                    y 2 comprobantes con IA de muestra. Premium: 150 consultas/mes (hasta 8/día) y 60 comprobantes/mes
+                    (hasta 2/día). Sin anuncios en Premium.</span>
             </p>
         </div>
     </section>
@@ -629,7 +637,7 @@
                         <span data-i18n="faq_q1">¿Saldo es gratis?</span>
                         <i class="fas fa-chevron-down text-gray-400 transition-transform duration-200 group-open:rotate-180"></i>
                     </summary>
-                    <p class="mt-4 text-gray-600" data-i18n="faq_a1">Sí. Saldo se descarga gratis en Google Play. El plan Gratuito incluye anuncios y las funciones básicas; el plan Premium añade clientes ilimitados, sincronización automática, sin anuncios y una cuota ampliada del asistente con IA.</p>
+                    <p class="mt-4 text-gray-600" data-i18n="faq_a1">Sí. Saldo se descarga gratis en Google Play. El plan Gratuito incluye anuncios, las funciones básicas y 5 consultas de texto y 2 comprobantes con IA de muestra. El plan Premium añade clientes ilimitados, sincronización automática, sin anuncios y el asistente con IA con 150 consultas y 60 comprobantes al mes.</p>
                 </details>
                 <details class="group border rounded-2xl p-6 transition open:shadow-md">
                     <summary class="flex justify-between items-center gap-4 cursor-pointer font-semibold text-gray-900 select-none list-none [&::-webkit-details-marker]:hidden">
@@ -666,6 +674,13 @@
                     </summary>
                     <p class="mt-4 text-gray-600" data-i18n="faq_a6">Saldo está disponible para Android en Google Play. Los planes Premium se pagan dentro de la app a través de Google Play; los precios se muestran en pesos colombianos (COP) y pueden variar según tu país.</p>
                 </details>
+                <details class="group border rounded-2xl p-6 transition open:shadow-md">
+                    <summary class="flex justify-between items-center gap-4 cursor-pointer font-semibold text-gray-900 select-none list-none [&::-webkit-details-marker]:hidden">
+                        <span data-i18n="faq_q7">¿Cuántas consultas con IA incluye cada plan?</span>
+                        <i class="fas fa-chevron-down text-gray-400 transition-transform duration-200 group-open:rotate-180"></i>
+                    </summary>
+                    <p class="mt-4 text-gray-600" data-i18n="faq_a7">El plan Gratuito incluye 5 consultas de texto y 2 comprobantes con IA de muestra (de por vida, sin renovación mensual). El plan Premium incluye 150 consultas de texto al mes (hasta 8 por día) y 60 comprobantes al mes (hasta 2 por día). Los cupos se renuevan por día y por mes a medianoche UTC. Los planes Premium mensual y anual tienen los mismos límites.</p>
+                </details>
             </div>
         </div>
     </section>
@@ -699,6 +714,10 @@
                                     data-i18n="plan_monthly_feature3">Sin anuncios</span></li>
                             <li><i class="fas fa-check mr-2" style="color: #09184D;"></i> <span
                                     data-i18n="plan_monthly_feature4">Periodo de gracia</span></li>
+                            <li><i class="fas fa-check mr-2" style="color: #09184D;"></i> <span
+                                    data-i18n="plan_monthly_feature5">Asistente IA: 150 consultas/mes (hasta 8/día)</span></li>
+                            <li><i class="fas fa-check mr-2" style="color: #09184D;"></i> <span
+                                    data-i18n="plan_monthly_feature6">Asistente IA: 60 comprobantes/mes (hasta 2/día)</span></li>
                         </ul>
                     </div>
                 </div>
@@ -729,11 +748,17 @@
                                     data-i18n="plan_annual_feature3">Sin anuncios</span></li>
                             <li><i class="fas fa-star mr-2" style="color: #09184D;"></i> <span
                                     data-i18n="plan_annual_feature4">Periodo de gracia 14 días</span></li>
+                            <li><i class="fas fa-star mr-2" style="color: #09184D;"></i> <span
+                                    data-i18n="plan_annual_feature5">Asistente IA: 150 consultas/mes (hasta 8/día)</span></li>
+                            <li><i class="fas fa-star mr-2" style="color: #09184D;"></i> <span
+                                    data-i18n="plan_annual_feature6">Asistente IA: 60 comprobantes/mes (hasta 2/día)</span></li>
                         </ul>
                     </div>
                 </div>
             </div>
-            <p class="text-sm text-gray-400 mt-8" data-i18n="plans_disclaimer">* Los precios pueden variar según tu
+            <p class="text-sm text-gray-600 mt-8" data-i18n="plans_free_note">Plan Gratuito: incluye 5 consultas de
+                texto y 2 comprobantes con IA de muestra (en total).</p>
+            <p class="text-sm text-gray-400 mt-2" data-i18n="plans_disclaimer">* Los precios pueden variar según tu
                 región. Consulta Google Play para
                 precios exactos en tu país.</p>
         </div>
